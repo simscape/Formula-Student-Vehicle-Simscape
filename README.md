@@ -19,7 +19,10 @@ Test Models in MATLAB Online: [![Open in MATLAB Online](https://www.mathworks.co
 
 View on File Exchange:  [![View Formula Student Vehicle with Simscape on File Exchange](https://www.mathworks.com/matlabcentral/images/matlab-file-exchange.svg)](https://www.mathworks.com/matlabcentral/fileexchange/172279-formula-student-vehicle-with-simscape)  
 
-**Please visit the [Simscape Vehicle Templates Overview](https://www.mathworks.com/solutions/physical-modeling/simscape-vehicle-templates.html) page** for animations and videos that show what you can do with these models.  The full version of the Simscape Vehicle Templates with all variants can be accessed here: [Simscape Vehicle Templates Repository](https://www.mathworks.com/solutions/physical-modeling/simscape-vehicle-templates.html).
+**Please visit the [Simscape Vehicle Templates Overview](https://www.mathworks.com/solutions/physical-modeling/simscape-vehicle-templates.html) page** 
+for animations and videos that show what you can do with these models.  The full version of the 
+Simscape Vehicle Templates with all variants can be accessed here: 
+[Simscape Vehicle Templates Repository](https://www.mathworks.com/matlabcentral/fileexchange/79484-simscape-vehicle-templates).
 
 ![](Scripts_Data/Overview/Simscape_Vehicle_Templates_FSAE_animation.png)
 
