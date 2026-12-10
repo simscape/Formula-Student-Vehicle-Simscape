@@ -1,23 +1,25 @@
-# **​​Formula Student Vehicle with Simscape&trade;**
+# **Formula Student Vehicle with Simscape&trade;**
 
-This library contains a multibody model of a formula student vehicle 
-with an electric powertrain.  
+This specialized subset of the Simscape Vehicle Templates includes **targeted examples 
+to help Formula Student teams get started** with simulating vehicles. The templates include 
+a **fully parameterized vehicle model** that you can configure, including **different suspension types**. 
+You can select different **events including skidpad**. Quarter-car models let you **explore suspension design**.
+
+This multibody model of a formula student vehicle is integrated with an electric powertrain.  
 You can:
 
-   1. Select different suspension types.
-   2. Adjust parameter values for the selected vehicle configuration.
-   3. Configure the vehicle model to run different maneuvers.
-   4. Visualize the simulation results in a 3D animation.
+1. Select different suspension types.
+2. Adjust parameter values for the selected vehicle configuration.
+3. Configure the vehicle model to run different maneuvers.
+4. Visualize the simulation results in a 3D animation.
 
-The templates are designed to be extendable. Create your own variant for any portion 
-of the vehicle model (such as the brakes, suspension, or drivetrain) and you can 
-adjust the libraries so that variant can be selected.
+The templates are designed to be extendable. Create your own variant for any portion of the vehicle model (such as the brakes, suspension, or drivetrain) and you can adjust the libraries so that variant can be selected.
 
 Test Models in MATLAB Online: [![Open in MATLAB Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/github/v1?repo=simscape/Formula-Student-Vehicle-Simscape&project=SSVT_FSAE.prj)
 
 View on File Exchange:  [![View Formula Student Vehicle with Simscape on File Exchange](https://www.mathworks.com/matlabcentral/images/matlab-file-exchange.svg)](https://www.mathworks.com/matlabcentral/fileexchange/172279-formula-student-vehicle-with-simscape)  
 
-**Please visit the [Simscape Vehicle Templates](https://www.mathworks.com/solutions/physical-modeling/simscape-vehicle-templates.html) page** for animations and videos that show what you can do with these models.
+**Please visit the [Simscape Vehicle Templates Overview](https://www.mathworks.com/solutions/physical-modeling/simscape-vehicle-templates.html) page** for animations and videos that show what you can do with these models.  The full version of the Simscape Vehicle Templates with all variants can be accessed here: [Simscape Vehicle Templates Repository](https://www.mathworks.com/solutions/physical-modeling/simscape-vehicle-templates.html).
 
 ![](Scripts_Data/Overview/Simscape_Vehicle_Templates_FSAE_animation.png)
 
