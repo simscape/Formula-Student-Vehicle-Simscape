@@ -6,6 +6,10 @@ All notable changes to **​​Formula Student Vehicle with Simscape&trade;** ar
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). 
 Release dates are written as `YYYY-MM`.
 
+## [5.1] - 2026-12
+### Changed
+1. Added "Open in MATLAB Online" button to README.md
+
 ## [5.0] - 2026-12
 
 ### Changed
